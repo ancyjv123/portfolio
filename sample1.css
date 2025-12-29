@@ -1,0 +1,71 @@
+p
+{
+    color:red;
+    font-size: medium;
+    line-height: normal;
+    text-decoration: double;
+
+}
+h1
+{
+    border: 1px solid;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 150px;
+    margin-right: 100px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2cm;
+    
+    
+}
+p
+{
+    background-color:yellow;
+    border: 1px solid;
+    padding-top: 20px;
+    padding-bottom:20px ;
+    padding-left: 30px;
+    padding-right: 30px;
+    text-shadow: 2px 2px;
+
+
+    
+}
+
+ul
+{
+    background-color: powderblue;
+    margin: 50px 100px 50px 40px;
+    height:100px;
+    width:70% ;
+    border: 1px;
+    background-image: url(flower.jpg);
+    background-repeat: repeat;
+    background-position: 3cm;
+    padding: 30px 60px 50px 50px;
+    
+}
+div
+{
+    background-color: blueviolet;
+    border: 1px solid;
+    margin: 10px 10px ;
+    padding: 10px 10px;
+    color: black;
+}
+.a
+{
+    position:fixed;
+    bottom:0px;
+    right:0px;
+    height: 50px;
+    width: 50px;
+    border: 2px;
+}
+ol
+{
+    background-color: aqua;
+    list-style: circle ;
+    list-style: decimal-leading-zero;
+}

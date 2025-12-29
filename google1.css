@@ -1,0 +1,100 @@
+body
+{
+    background-color: white;
+    border: 400px;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#1e5799+0,2989d8+50,207cca+51,7db9e8+100;Blue+Gloss+Default */
+background: linear-gradient(to bottom,  #1e5799 0%,#2989d8 50%,#207cca 51%,#7db9e8 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+
+}
+input
+{
+   position: relative;
+   left:500px;
+   bottom: 150px;
+   padding:10px;
+   width: 200px;
+}
+h5
+{
+    color: blue;
+    position: relative;
+    left: 500px;
+    bottom: 150px;
+    padding:10px;
+   width: 300px;
+}
+p
+{
+     position: relative;
+    left: 500px;
+    bottom: 150px;
+    padding:10px;
+   width: 450px;
+   
+
+}
+h3
+{
+    position: relative;
+    left: 750px;
+    bottom: 90px;
+
+ 
+}
+button
+{
+    position: relative;
+    left: 900px;
+    background-color: blue;
+    bottom: 129px;
+    border-radius: 100px;
+    border: none;
+}
+.h
+{
+   
+    position: relative;
+    left:120px ;
+    bottom: 50px;
+}
+.center
+{
+    position: relative;
+    bottom: 4px;
+    width: 1000px;
+    margin: 80px;
+    padding: 40px 35px;
+    border-radius: 8px;
+    text-align: left;
+    left:20px;
+    background-color:white ;
+    box-shadow: rgba(255, 58, 58, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+h2,h4,img
+{
+    position: relative;
+    left: 250px;
+    bottom: 50px;
+    
+}
+.footer-links
+{
+    position: relative;
+color: blue;
+     left: 900px;
+    bottom: 100px;
+    padding:10px;
+   width: 300px;
+}
+.j
+{
+    color: blue;
+    position: relative;
+    left: 872px;
+    bottom: 194px;
+    width: 300px;
+    
+}
+
+
+    

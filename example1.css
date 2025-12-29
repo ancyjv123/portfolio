@@ -1,0 +1,22 @@
+body
+{
+    background: #258dc8;
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#258dc8+0,258dc8+100;Blue+Flat+%231 */
+background: linear-gradient(to bottom,  #258dc8 0%,#258dc8 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+height: 500px;
+padding: auto;
+margin: auto;
+}
+h1
+{
+    padding: 90px;
+    letter-spacing: 10px;
+}
+h4
+{
+ bottom: 90px;
+ position: relative;
+}
+
+   
+

@@ -1,0 +1,71 @@
+body
+{
+    background-image: url("download.jpg");
+}
+.container
+{
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+    margin: 100px;
+    background:rgba(255, 255, 255, 0);
+    border: 50px;
+    border-radius: 25px;
+    position: relative;
+    left: 340px;
+    box-shadow: rgba(255, 58, 58, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+
+}
+.a
+{
+    width: 300px;
+    padding: 10px;
+    height: 4px;
+    margin: 10px;
+    font-size: 16px;
+    left: 100px;
+    border: none;
+    
+}
+hr
+{
+   width: 340px;
+}
+h2
+{
+    color: white;
+}
+.signup-btn
+{
+    border-radius: 50px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-size: medium;
+    width: 90px;
+    padding: 2px;
+}
+.subtitle,.forgot,.not-member
+{
+    color: white;
+}
+.login-btn
+{
+    background-color: green;
+    width: 350px;
+    color: white;
+    padding: 4px;
+    margin: 10px;
+    border: none;
+}
+input
+{
+    width: 340px;
+    color: white;
+    padding: 4px;
+    margin: 10px;
+}
+
+
+   
+    
